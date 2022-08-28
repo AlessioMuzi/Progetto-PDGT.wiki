@@ -6,5 +6,5 @@ Gli argomenti trattati nel corso di Piattaforme Digitali per la Gestione del Ter
 
 Inoltre, sono previste lezioni pratiche in laboratorio che illustrano come sviluppare un web service in JavaScript, come gestire l'autenticazione, come utilizzare Git e GitHub e come rilasciare le proprie applicazioni in CD (Glitch.com, Heroku).
 
-## Specifiche del progetto:
-In questa sezione verranno definite le specifiche del progetto.
+## Funzionalità del progetto:
+Lo scopo del progetto è quello di lavorare con richieste HTTP e autenticazione. L'intero servizio è accessibile solamente dopo aver effettuato un login, il qual può conferire i permessi da amministratore o meno. Una volta effettuato l'accesso, è possibile visualizzare tutti i dati delle città, visualizzare i dati di una singola città tramite l'id, eliminare i dati di una città o modificare un parametro precedentemente inserito. 
